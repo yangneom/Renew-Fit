@@ -1,0 +1,19 @@
+.stats { margin-block: 1.25rem; }
+.stat { text-decoration: none; color: var(--ink); padding: 1rem 1.25rem; }
+.stat strong { display: block; font-size: 1.8rem; color: var(--plum); }
+.toolbar { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; margin-bottom: 1rem; }
+.toolbar input { flex: 1 1 240px; width: auto; }
+.toolbar select { width: auto; }
+.table-box { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+table { width: 100%; border-collapse: collapse; font-size: .93rem; }
+th, td { text-align: left; padding: .8rem 1rem; border-bottom: 1px solid var(--line); }
+th { background: var(--mist); font-size: .8rem; }
+tbody tr:hover { background: #fdf6f8; }
+.empty { text-align: center; color: var(--muted); padding: 2rem; }
+.pager { display: flex; gap: 1rem; justify-content: center; }
+@media (max-width: 760px) {
+    thead { display: none; }
+    tr { display: block; border-bottom: 1px solid var(--line); padding: .5rem 0; }
+    td { display: flex; justify-content: space-between; gap: 1rem; border: 0; padding: .25rem 1rem; overflow-wrap: anywhere; }
+    td[data-label]::before { content: attr(data-label); color: var(--muted); }
+}

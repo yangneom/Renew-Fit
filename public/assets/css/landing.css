@@ -1,0 +1,20 @@
+.hero { background: linear-gradient(120deg, #fde8ee, var(--mist)); padding-block: 4rem; }
+.hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: center; }
+.eyebrow { color: var(--rose); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; }
+.lead { font-size: 1.15rem; color: var(--muted); }
+.pass { display: flex; flex-direction: column; gap: .5rem; justify-content: flex-end; min-height: 210px; padding: 1.75rem; border-radius: 22px; color: var(--white); background: linear-gradient(140deg, var(--plum), #86639b 60%, var(--rose)); box-shadow: 0 20px 40px rgba(74, 58, 99, .25); transform: rotate(-3deg); }
+.pass strong { font-size: 1.8rem; }
+.pass-brand { margin-bottom: auto; letter-spacing: .2em; text-transform: uppercase; font-size: .75rem; }
+.plan { display: flex; flex-direction: column; }
+.plan .button { margin-top: auto; text-align: center; }
+.plan.featured { border: 2px solid var(--rose); }
+.price { font-size: 1.9rem; font-weight: 700; margin: .5rem 0; }
+.price span { font-size: .9rem; font-weight: 400; color: var(--muted); }
+.checks { padding-left: 1.1rem; margin-bottom: 1.5rem; }
+.checks li::marker { content: "✓  "; color: var(--rose); }
+.steps { list-style: none; padding: 0; counter-reset: step; }
+.steps li::before { counter-increment: step; content: counter(step); display: inline-grid; place-items: center; width: 2rem; height: 2rem; margin-bottom: .75rem; border-radius: 50%; background: var(--lavender); font-weight: 700; }
+@media (max-width: 760px) {
+    .hero { padding-block: 2.5rem; }
+    .hero-grid { grid-template-columns: 1fr; }
+}
