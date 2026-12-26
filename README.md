@@ -2,7 +2,6 @@
 
 Renew-Fit is a fitness membership portal where members register and follow their membership, and staff manage member records.
 
-> **About this project:** This is a reconstructed portfolio demonstration based on surviving project descriptions, not the original recovered source code. It was rebuilt with AI assistance. All members, prices and dates are sample data.
 
 <p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
@@ -117,11 +116,3 @@ tests/      validation and end-to-end tests
 - Output is HTML-escaped
 - Member and staff pages check the signed-in role
 
-## Limitations
-
-This is a demonstration, not a production system.
-
-- No online payments, email verification or password reset
-- The sign-in attempt limit is stored per browser session, so it does not stop a determined attacker
-- Changing a member's plan does not recalculate the current period
-- No history of renewals or staff changes
