@@ -1,19 +1,41 @@
-# Renew-Fit
+<p align="center"><img src="docs/assets/banner.svg" alt="Renew-Fit, a fitness membership portal" width="100%"></p>
 
-A fitness membership portal built with HTML, CSS, JavaScript, PHP and MySQL.
+Renew-Fit is a fitness membership portal where members register and follow their membership, and staff manage member records.
 
 > **About this project:** This is a reconstructed portfolio demonstration based on surviving project descriptions, not the original recovered source code. It was rebuilt with AI assistance. All members, prices and dates are sample data.
 
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
+
 ## Features
 
-- Landing page with membership plans
-- Member registration with browser and server validation
-- Member sign-in and a membership page showing plan, status and dates
-- Separate staff sign-in
-- Member search, status filter and pagination
-- Editing member information
-- Activating, renewing, suspending and restoring memberships
-- Responsive layout for desktop and mobile
+| Who | What they can do |
+| :-- | :-- |
+| **Visitors** | View the membership plans and register |
+| **Members** | Sign in and check their plan, status and membership dates |
+| **Staff** | Search and filter members, edit details, activate, renew, suspend and restore memberships |
+
+Forms are checked in the browser and on the server, and the layout works on desktop and mobile.
+
+## Technology stack
+
+| Layer | Tools |
+| :-- | :-- |
+| Interface | HTML, CSS, JavaScript |
+| Backend | PHP with PDO |
+| Database | MySQL or MariaDB |
+| Tests | Plain PHP scripts |
+
+## Architecture
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FCE8EE','primaryBorderColor':'#D9849C','primaryTextColor':'#4F4855','lineColor':'#8E8792','secondaryColor':'#EEE9F8','tertiaryColor':'#FFF8F0'}}}%%
+flowchart LR
+    A[Browser] --> B[PHP pages in public]
+    B --> C[Validation and sign-in checks]
+    B --> D[Member and plan repositories]
+    D --> E[(MySQL database)]
+    B --> F[Shared views]
+```
 
 ## Membership statuses
 
@@ -83,6 +105,7 @@ database/   schema and sample data
 public/     pages, admin pages, CSS, JavaScript and images
 src/        repositories, validation, authentication and helpers
 views/      shared header, footer, plan card and form fields
+docs/       README artwork
 tests/      validation and end-to-end tests
 ```
 
