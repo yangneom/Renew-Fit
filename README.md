@@ -4,8 +4,6 @@ A fitness membership portal built with HTML, CSS, JavaScript, PHP and MySQL.
 
 > **About this project:** This is a reconstructed portfolio demonstration based on surviving project descriptions, not the original recovered source code. It was rebuilt with AI assistance. All members, prices and dates are sample data.
 
-![Landing page](docs/screenshots/landing.png)
-
 ## Features
 
 - Landing page with membership plans
@@ -104,13 +102,3 @@ This is a demonstration, not a production system.
 - The sign-in attempt limit is stored per browser session, so it does not stop a determined attacker
 - Changing a member's plan does not recalculate the current period
 - No history of renewals or staff changes
-
-## Screenshots
-
-| Registration validation | My membership |
-|---|---|
-| ![Registration](docs/screenshots/register-validation.png) | ![Membership](docs/screenshots/membership.png) |
-
-| Staff member list | Member record |
-|---|---|
-| ![Members](docs/screenshots/admin-members.png) | ![Member](docs/screenshots/admin-member.png) |
